@@ -1,0 +1,170 @@
+h2{
+    color: #202088;
+    font-family: "futura";
+    text-align: center;
+    font-size:  40px;
+
+ }
+
+body{
+   font-family:  "futura";
+   background-color: #f4f4f4;
+    padding: 40px;
+
+}
+
+.form-container {
+    background: white;
+    padding: 70px;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #557abf;
+    color: white;
+    border: none;
+    padding: 25px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+
+}
+
+button:hover {
+    background-color: #918888;
+}
+
+.form-group:last-child {
+    text-align: center;
+}
+
+header {
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    margin: 0;
+    display: block;
+    margin-bottom: 50px;
+}
+
+
+header h1 {
+    margin: 0;
+    font-size: 50px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+footer{
+    text-align: -moz-left;
+
+}
+
+footer a {
+    color: #ae9494;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+h3{
+    color: #262d3a;
+    font-family: "futura";
+    text-align: center;
+    font-size:  60px;
+    text-transform: uppercase;
+    margin-bottom:  50px;
+
+}
+
+.carousel {
+    margin-top: -50px;
+    margin-bottom: 50px;
+}
+
+.homepage-title {
+    margin-bottom: 50px !important;
+}
+
+
+
+p {
+   font-family: "Hiragino Mincho Pro", serif;
+    font-size:  20px;
+    margin-bottom: 40px;
+
+}
+
+.btn {
+  border: 1px solid black;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-start; /* or flex-end for right */
+    padding: 20px;
+    gap: 10px; /* adds space between buttons */
+}
+
+.custom-grey-btn {
+    background-color: grey;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    text-decoration: none;
+    border-radius: 5px;
+    position: relative;
+    top: -120px; /* move upward */
+}
+
+textarea{
+    font-family: "futura";
+}

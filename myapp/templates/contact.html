@@ -1,0 +1,69 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CONTACT US PAGE</title>
+</head>
+<body>
+<header>
+    <h1>Contact Us</h1>
+  <div class="button-container">
+    <a href="{% url 'home' %}" class="custom-grey-btn">Go to Homepage</a>
+    <a href="{% url 'login' %}" class="custom-grey-btn">Log In</a>
+  </div>
+</header>
+
+</header>
+
+
+{#contact form starts here#}
+<form class="form-container" action="{% url 'my_contact' %}" method="post">
+    {% csrf_token %}
+    <h2>Contact Us Page</h2>
+
+    <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" name="name" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="text" name="email" required>
+    </div>
+
+    <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" name="subject" required>
+    </div>
+
+    <div class="form-group">
+        <label for="message">Message</label>
+        <textarea name="message" rows="10" required></textarea>
+    </div>
+
+    <div class="form-group">
+        <button type="submit">Send Message</button>
+    </div>
+</form>
+
+{#contact form ends here#}
+
+<footer>
+    <p>&copy; 2025 Hodhan's Website. All rights reserved.</p>
+    <p>Designed by Hodhan | Using Django</p>
+    <p>Nairobi, Kenya</p>
+    <p>
+        <a href="https://github.com/hodhanhassan99">Contact Us</a>
+    </p>
+</footer>
+
+
+
+
+</body>
+</html>

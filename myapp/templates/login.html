@@ -1,0 +1,60 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static "style.css" %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>LOG IN PAGE</title>
+</head>
+<body>
+<header>
+    <h1>LOG IN</h1>
+    <div class="button-container">
+  <a href="{% url 'home' %}" class="custom-grey-btn">Back to Homepage</a>
+</div>
+
+</header>
+{#start of login form#}
+<form action="{% url 'login_submit' %}" class="form-container" method="post">
+   {% csrf_token %}
+   <h2>Log In</h2>
+{#first div#}
+<div class="form-group">
+    <label for="name">Name</label>
+    <textarea id="name" name="name" rows="1" cols="30" placeholder="Enter Full Name" required></textarea>
+</div>
+{#second div#}
+<div class="form-group">
+        <label for="email">Email</label>
+        <input type="text" name="email" required>
+    </div>
+{#third div#}
+<div class="form-group">
+        <label for="age">Age</label>
+        <input type="number" name="age" required>
+    </div>
+{#fourth div#}
+<div class="form-group">
+  <label for="bio">Bio</label>
+  <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Write something about yourself"></textarea>
+</div>
+{#fifth div#}
+ <div class="form-group">
+        <button type="submit">Log In</button>
+    </div>
+{#end of login form#}
+
+</form>
+<footer>
+    <p>&copy; 2025 Hodhan's Website. All rights reserved.</p>
+    <p>Designed by Hodhan | Using Django</p>
+    <p>Nairobi, Kenya</p>
+    <p>
+        <a href="https://github.com/hodhanhassan99">Contact Us</a>
+    </p>
+</footer>
+</body>
+</html>
